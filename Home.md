@@ -3,4 +3,4 @@
 |Topic|Code|Blog post|
 |---|---|---|
 |Linear models|[link](https://github.com/bianca-stancu/QuantHCI2019/blob/master/linear_models.R)|[link](https://bianca-stancu.github.io/quanthci/2019/03/09/LinearModels.html)|
-|Linear models|[link](https://github.com/bianca-stancu/QuantHCI2019/blob/master/assumptions_linear_model.R)|[link](https://bianca-stancu.github.io/quanthci/2019/03/13/Assumptions.html)|
+|Statistical assumptions|[link](https://github.com/bianca-stancu/QuantHCI2019/blob/master/assumptions_linear_model.R)|[link](https://bianca-stancu.github.io/quanthci/2019/03/13/Assumptions.html)|
