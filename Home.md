@@ -4,3 +4,4 @@
 |---|---|---|
 |Linear models|[link](https://github.com/bianca-stancu/QuantHCI2019/blob/master/linear_models.R)|[link](https://bianca-stancu.github.io/quanthci/2019/03/09/LinearModels.html)|
 |Statistical assumptions|[link](https://github.com/bianca-stancu/QuantHCI2019/blob/master/assumptions_linear_model.R)|[link](https://bianca-stancu.github.io/quanthci/2019/03/13/Assumptions.html)|
+|Graphs|[link](https://github.com/bianca-stancu/QuantHCI2019/blob/master/graphs_ggplot2.R)|[link](https://bianca-stancu.github.io/quanthci/2019/03/14/Graphs.html)|
